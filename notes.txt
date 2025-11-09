@@ -1,1 +1,2 @@
 hello - my first note!
+this is the second line !
