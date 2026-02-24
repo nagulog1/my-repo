@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML Form Example – Part B Q1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .form-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      width: 100%;
+      max-width: 480px;
+    }
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 24px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #555;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 9px 12px;
+      margin-bottom: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+    .radio-group,
+    .checkbox-group {
+      margin-bottom: 16px;
+    }
+    .radio-group label,
+    .checkbox-group label {
+      font-weight: normal;
+      display: inline;
+      margin-left: 6px;
+    }
+    .radio-group input,
+    .checkbox-group input {
+      margin-bottom: 6px;
+    }
+    input[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      background-color: #2980b9;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background-color: #21618c;
+    }
+    #confirmation {
+      display: none;
+      margin-top: 16px;
+      padding: 12px;
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+      border-radius: 6px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Student Registration Form</h2>
+
+    <form id="registrationForm">
+
+      <!-- Text input -->
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+
+      <!-- Email input -->
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+      <!-- Password input -->
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Create a password" required />
+
+      <!-- Number input -->
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="120" required />
+
+      <!-- Dropdown / Select -->
+      <label for="course">Select Course:</label>
+      <select id="course" name="course" required>
+        <option value="">-- Choose a course --</option>
+        <option value="bca">BCA</option>
+        <option value="bsc">B.Sc Computer Science</option>
+        <option value="mca">MCA</option>
+        <option value="mtech">M.Tech</option>
+      </select>
+
+      <!-- Radio buttons -->
+      <div class="radio-group">
+        <label>Gender:</label><br />
+        <input type="radio" id="male" name="gender" value="male" required />
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other" />
+        <label for="other">Other</label>
+      </div>
+
+      <!-- Checkbox -->
+      <div class="checkbox-group">
+        <label>Hobbies:</label><br />
+        <input type="checkbox" id="coding" name="hobbies" value="coding" />
+        <label for="coding">Coding</label><br />
+        <input type="checkbox" id="reading" name="hobbies" value="reading" />
+        <label for="reading">Reading</label><br />
+        <input type="checkbox" id="gaming" name="hobbies" value="gaming" />
+        <label for="gaming">Gaming</label>
+      </div>
+
+      <!-- Textarea -->
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" rows="3" placeholder="Enter your address"></textarea>
+
+      <!-- Submit button -->
+      <input type="submit" value="Register" />
+    </form>
+
+    <div id="confirmation">
+      ✅ Registration submitted successfully!
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("registrationForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("confirmation").style.display = "block";
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
