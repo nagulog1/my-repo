@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Event Listener – Part B Q3</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #fff;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      max-width: 480px;
+      width: 100%;
+    }
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #555;
+      margin-bottom: 28px;
+      line-height: 1.6;
+    }
+    #alertBtn {
+      padding: 12px 30px;
+      font-size: 16px;
+      background-color: #2980b9;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    #alertBtn:hover {
+      background-color: #21618c;
+    }
+    .code-block {
+      background: #2c2c2c;
+      color: #f8f8f2;
+      padding: 16px 20px;
+      border-radius: 8px;
+      font-family: "Courier New", monospace;
+      font-size: 14px;
+      white-space: pre;
+      text-align: left;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Part-B Q3 – JavaScript Event Listener</h2>
+    <p>Click the button below. A JavaScript event listener will display an alert.</p>
+
+    <!-- The button -->
+    <button id="alertBtn">Click Me</button>
+
+    <!-- Code explanation -->
+    <div class="code-block">// JavaScript event listener that shows an alert on click
+document.getElementById("alertBtn")
+  .addEventListener("click", function () {
+    alert("Button was clicked!");
+  });</div>
+  </div>
+
+  <script>
+    // Event listener that displays an alert when the button is clicked
+    document.getElementById("alertBtn").addEventListener("click", function () {
+      alert("Button was clicked!");
+    });
+  </script>
+
+</body>
+</html>
